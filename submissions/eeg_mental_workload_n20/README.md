@@ -134,6 +134,10 @@ Note: The model comparison table reports fold-level mean ± standard deviation, 
 - `report/kiem_tra_lan_2.md` — Progress Test 2.
 - `report/datasheet_stew.md` — STEW dataset datasheet.
 - `report/tripod_ai_checklist.md` — TRIPOD+AI checklist.
+- `report/references.bib` — BibTeX references (19 entries; every DOI checked against Crossref/DataCite on 2026-12-12).
+- `slides/N20_EEG_Mental_Workload_slides_final.pptx` — Final presentation slides.
+- `requirements.txt` — Pinned Python package versions.
+- `src/analyze_lab_phase2.py`, `src/read_edf.py` — Phase 2 pilot lab recording (1 participant, 6 trials, 0-back vs 2-back while driving a simulator); results in `results/lab_phase2/`. The raw EDF files are not committed (the EDF header contains the participant name).
 - `src/stew_pipeline.py` — Raw EEG processing, feature extraction, and model comparison.
 - `src/STEW_pipeline_N20.ipynb` — Notebook version for Google Colab.
 - `src/evaluate_extended.py` — Extended evaluation, including AUC, Brier score, calibration, bootstrap confidence intervals, and ablation analysis.
